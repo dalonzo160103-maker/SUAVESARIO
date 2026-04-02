@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suavesaurio – Papel Higiénico por Suscripción | Lima Este</title>
+  <meta name="description" content="Papel higiénico premium que llega a tu puerta. Sin cargar, sin tráfico. 24 rollos por S/ 49.90 con envío gratis a Lima Este." />
+  <!-- Poppins via Google Fonts – único recurso externo permitido (fuente) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       HEADER – Logo + Navegación principal + CTA secundario
+  ================================================================ -->
+  <header class="site-header">
+    <div class="container header__inner">
+
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Suavesaurio – Ir al inicio">
+        <span class="logo__icon" aria-hidden="true">🦕</span>
+        <span class="logo__text">Suavesaurio</span>
+      </a>
+
+      <!-- Nav principal (se oculta en móvil y abre con hamburguesa) -->
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav__list" role="list">
+          <li><a href="#hero"     class="nav__link">Beneficios</a></li>
+          <li><a href="#pricing"  class="nav__link">Precios</a></li>
+          <li><a href="#checkout" class="nav__link">Suscripción</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA secundario (visible en desktop) -->
+      <a href="#pricing" class="btn btn--secondary">Pedir mi caja</a>
+
+      <!-- Botón hamburguesa – solo visible en móvil -->
+      <button
+        class="nav-toggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        type="button"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================================================================
+         HERO – Propuesta de valor + Imagen producto + Beneficios
+    ================================================================ -->
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+
+        <!-- Columna de texto -->
+        <div class="hero__content">
+          <span class="hero__eyebrow">✨ Suscripción sin complicaciones</span>
+          <h1 class="hero__title">
+            El papel higiénico que llega a tu puerta.
+            <span class="hero__title--accent">Sin cargar, sin tráfico.</span>
+          </h1>
+          <p class="hero__subtitle">
+            <strong>24 rollos premium por solo S/ 49.90</strong> con
+            <strong>envío gratis a Lima Este</strong>. Recíbelo en casa,
+            cuando lo necesites, sin moverte del sofá.
+          </p>
+          <a href="#pricing" class="btn btn--primary btn--lg">
+            ¡Quiero mi Caja Suavesaurio!
+          </a>
+          <p class="hero__guarantee">🔒 Sin contratos. Cancela cuando quieras.</p>
+        </div>
+
+        <!-- Imagen / Placeholder visual del producto -->
+        <figure class="hero__image-wrapper" aria-label="Producto Suavesaurio">
+          <div class="product-visual" aria-hidden="true">
+            <div class="product-visual__box">
+              <div class="product-visual__top-strip">
+                <span class="product-visual__brand">🦕 Suavesaurio</span>
+                <span class="product-visual__tag">Premium</span>
+              </div>
+              <div class="product-visual__rolls">
+                <span>🧻</span><span>🧻</span><span>🧻</span>
+                <span>🧻</span><span>🧻</span><span>🧻</span>
+              </div>
+              <div class="product-visual__count">24 rollos doble hoja</div>
+              <div class="product-visual__badge">Envío GRATIS 🚚</div>
+            </div>
+            <!-- Decoración: burbujas de fondo -->
+            <span class="product-visual__bubble product-visual__bubble--1" aria-hidden="true"></span>
+            <span class="product-visual__bubble product-visual__bubble--2" aria-hidden="true"></span>
+            <span class="product-visual__bubble product-visual__bubble--3" aria-hidden="true"></span>
+          </div>
+          <figcaption class="visually-hidden">
+            Caja Suavesaurio con 24 rollos de papel higiénico premium
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <!-- Franja de 3 beneficios clave -->
+      <div class="benefits-strip">
+        <div class="container">
+          <ul class="benefits-list" role="list">
+
+            <li class="benefits-list__item">
+              <span class="benefits-list__icon" aria-hidden="true">🚀</span>
+              <div class="benefits-list__body">
+                <strong class="benefits-list__title">Cero Esfuerzo</strong>
+                <p class="benefits-list__desc">Suscríbete una vez y recibe tu caja automáticamente cada mes</p>
+              </div>
+            </li>
+
+            <li class="benefits-list__item">
+              <span class="benefits-list__icon" aria-hidden="true">💰</span>
+              <div class="benefits-list__body">
+                <strong class="benefits-list__title">Precio de Fábrica</strong>
+                <p class="benefits-list__desc">Sin intermediarios. El mejor precio directo a ti</p>
+              </div>
+            </li>
+
+            <li class="benefits-list__item">
+              <span class="benefits-list__icon" aria-hidden="true">⏱️</span>
+              <div class="benefits-list__body">
+                <strong class="benefits-list__title">Ahorra Tiempo</strong>
+                <p class="benefits-list__desc">Nunca más olvides comprar papel en el supermercado</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         PRICING – Dos tarjetas de producto con selector de frecuencia
+    ================================================================ -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+
+        <header class="section-header">
+          <h2 class="section-title">Elige tu Caja Suavesaurio</h2>
+          <p class="section-subtitle">Selecciona el plan y la frecuencia de entrega que mejor se ajuste a tu familia</p>
+        </header>
+
+        <div class="pricing__grid">
+
+          <!-- ── Tarjeta 1: Caja Quincenal ── -->
+          <!--
+            Atributos data-* usados por app.js para capturar el pedido:
+              data-product-name : nombre visible del producto
+              data-price        : precio unitario
+          -->
+          <article
+            class="card"
+            data-product-name="Caja Quincenal (12 Rollos)"
+            data-price="29.90"
+          >
+            <div class="card__header">
+              <h3 class="card__title">Caja Quincenal</h3>
+              <p class="card__quantity">12 Rollos Premium</p>
+            </div>
+
+            <div class="card__price">
+              <span class="card__price-amount">S/ 29.90</span>
+              <span class="card__price-period">/ entrega</span>
+            </div>
+
+            <ul class="card__features" role="list">
+              <li>✅ 12 rollos doble hoja</li>
+              <li>✅ Envío gratis a Lima Este</li>
+              <li>✅ Cancela cuando quieras</li>
+              <li>✅ Entrega programada</li>
+            </ul>
+
+            <!-- Selector de Frecuencia – NO es un <select>, son botones accesibles -->
+            <fieldset class="freq-selector">
+              <legend class="freq-selector__label">Frecuencia de entrega:</legend>
+              <div class="freq-selector__options" role="group" aria-label="Selecciona la frecuencia de entrega">
+                <!-- data-freq = número de meses entre cada entrega -->
+                <button class="freq-btn freq-btn--active" data-freq="1" type="button" aria-pressed="true">1 mes</button>
+                <button class="freq-btn" data-freq="2" type="button" aria-pressed="false">2 meses</button>
+                <button class="freq-btn" data-freq="3" type="button" aria-pressed="false">3 meses</button>
+              </div>
+            </fieldset>
+
+            <button class="btn btn--primary btn--full add-to-order-btn" type="button">
+              Agregar al pedido →
+            </button>
+          </article>
+
+
+          <!-- ── Tarjeta 2: Caja Familiar (DESTACADA) ── -->
+          <article
+            class="card card--featured"
+            data-product-name="Caja Familiar (24 Rollos)"
+            data-price="49.90"
+          >
+            <!-- Badge "Más Popular" -->
+            <div class="card__badge" aria-label="Opción más popular">⭐ Más Popular</div>
+
+            <div class="card__header">
+              <h3 class="card__title">Caja Familiar</h3>
+              <p class="card__quantity">24 Rollos Premium</p>
+            </div>
+
+            <div class="card__price">
+              <span class="card__price-amount">S/ 49.90</span>
+              <span class="card__price-period">/ entrega</span>
+            </div>
+
+            <ul class="card__features" role="list">
+              <li>✅ 24 rollos doble hoja</li>
+              <li>✅ Envío gratis a Lima Este</li>
+              <li>✅ Cancela cuando quieras</li>
+              <li>✅ Entrega programada</li>
+              <li>⭐ Ahorra S/ 10 vs 2 cajas quincenales</li>
+            </ul>
+
+            <!-- Selector de Frecuencia – NO es un <select> -->
+            <fieldset class="freq-selector">
+              <legend class="freq-selector__label">Frecuencia de entrega:</legend>
+              <div class="freq-selector__options" role="group" aria-label="Selecciona la frecuencia de entrega">
+                <button class="freq-btn freq-btn--active" data-freq="1" type="button" aria-pressed="true">1 mes</button>
+                <button class="freq-btn" data-freq="2" type="button" aria-pressed="false">2 meses</button>
+                <button class="freq-btn" data-freq="3" type="button" aria-pressed="false">3 meses</button>
+              </div>
+            </fieldset>
+
+            <button class="btn btn--primary btn--full add-to-order-btn" type="button">
+              Agregar al pedido →
+            </button>
+          </article>
+
+        </div><!-- /pricing__grid -->
+      </div><!-- /container -->
+    </section>
+
+
+    <!-- ================================================================
+         CHECKOUT – Oculto por defecto. Se revela con JS al hacer clic
+                    en "Agregar al pedido".
+         aria-live="polite" : anuncia cambios a lectores de pantalla
+    ================================================================ -->
+    <section id="checkout" class="checkout hidden" aria-live="polite" aria-label="Formulario de pedido">
+      <div class="container">
+
+        <header class="section-header">
+          <h2 class="section-title">Completa tu pedido 🎉</h2>
+          <p class="section-subtitle">Solo un paso más para recibir tu Suavesaurio en casa</p>
+        </header>
+
+        <div class="checkout__inner">
+
+          <!-- ── Columna izquierda: Resumen + Zonas de cobertura ── -->
+          <aside class="order-summary" aria-label="Resumen y cobertura">
+
+            <!-- Resumen dinámico – JS lo rellena con los datos del producto elegido -->
+            <div class="order-summary__card">
+              <h3 class="order-summary__title">🛒 Tu pedido</h3>
+              <div id="orderSummary" class="order-summary__content">
+                <!-- app.js inserta aquí el resumen del producto seleccionado -->
+              </div>
+            </div>
+
+            <!-- Mapa/Lista de zonas de cobertura -->
+            <div class="coverage">
+              <h4 class="coverage__title">📍 Zonas de cobertura – Lima Este</h4>
+              <ul class="coverage__list" role="list">
+                <li class="coverage__item">
+                  <span class="coverage__dot" aria-hidden="true"></span>
+                  San Juan de Lurigancho
+                </li>
+                <li class="coverage__item">
+                  <span class="coverage__dot" aria-hidden="true"></span>
+                  El Agustino
+                </li>
+                <li class="coverage__item">
+                  <span class="coverage__dot" aria-hidden="true"></span>
+                  Ate
+                </li>
+                <li class="coverage__item">
+                  <span class="coverage__dot" aria-hidden="true"></span>
+                  Santa Anita
+                </li>
+                <li class="coverage__item">
+                  <span class="coverage__dot" aria-hidden="true"></span>
+                  La Molina
+                </li>
+              </ul>
+              <p class="coverage__note">🚚 Envío siempre gratis en todas las zonas</p>
+            </div>
+
+          </aside>
+
+          <!-- ── Columna derecha: Formulario de pedido ── -->
+          <div class="checkout__form-wrapper">
+            <form id="orderForm" class="order-form" novalidate>
+
+              <div class="form-group">
+                <label for="customerName" class="form-label">
+                  Nombre completo <span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="customerName"
+                  name="customerName"
+                  class="form-input"
+                  placeholder="Ej. María García Pérez"
+                  required
+                  autocomplete="name"
+                />
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="whatsapp" class="form-label">
+                  Número de WhatsApp <span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="whatsapp"
+                  name="whatsapp"
+                  class="form-input"
+                  placeholder="Ej. 987654321"
+                  required
+                  autocomplete="tel"
+                  pattern="[0-9]{9}"
+                  maxlength="9"
+                />
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="district" class="form-label">
+                  Distrito <span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <select id="district" name="district" class="form-select" required>
+                  <option value="" disabled selected>— Selecciona tu distrito —</option>
+                  <option value="San Juan de Lurigancho">San Juan de Lurigancho</option>
+                  <option value="El Agustino">El Agustino</option>
+                  <option value="Ate">Ate</option>
+                  <option value="Santa Anita">Santa Anita</option>
+                  <option value="La Molina">La Molina</option>
+                </select>
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="address" class="form-label">
+                  Dirección <span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  class="form-input"
+                  placeholder="Ej. Av. Las Flores 123, Urb. Los Rosales"
+                  required
+                  autocomplete="street-address"
+                />
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="reference" class="form-label">Referencia</label>
+                <input
+                  type="text"
+                  id="reference"
+                  name="reference"
+                  class="form-input"
+                  placeholder="Ej. Frente al parque, portón azul"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="deliveryDay" class="form-label">
+                  Día de entrega preferido <span class="form-required" aria-hidden="true">*</span>
+                </label>
+                <select id="deliveryDay" name="deliveryDay" class="form-select" required>
+                  <option value="" disabled selected>— Selecciona un día —</option>
+                  <option value="Lunes">Lunes</option>
+                  <option value="Martes">Martes</option>
+                  <option value="Miércoles">Miércoles</option>
+                  <option value="Jueves">Jueves</option>
+                  <option value="Viernes">Viernes</option>
+                  <option value="Sábado">Sábado</option>
+                </select>
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Botón submit con estado de carga -->
+              <button type="submit" class="btn btn--primary btn--full btn--lg submit-btn" id="submitBtn">
+                <span class="submit-btn__text">Finalizar Pedido y Coordinar Entrega 🚀</span>
+                <span class="submit-btn__loading" aria-hidden="true" hidden>Enviando pedido…</span>
+              </button>
+
+              <p class="form-disclaimer">
+                🔒 Al enviar coordinaremos tu primera entrega por WhatsApp.
+                Sin compromisos a largo plazo.
+              </p>
+
+            </form>
+          </div><!-- /checkout__form-wrapper -->
+
+        </div><!-- /checkout__inner -->
+      </div><!-- /container -->
+    </section>
+
+  </main>
+
+
+  <!-- ================================================================
+       FOOTER – Derechos de autor + enlaces básicos
+  ================================================================ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">
+        <span aria-hidden="true">🦕</span> Suavesaurio
+      </p>
+      <p class="footer__copyright">
+        © <span id="currentYear"></span> Suavesaurio. Todos los derechos reservados. Hecho con ❤️ en Lima, Perú.
+      </p>
+      <nav aria-label="Navegación del pie de página">
+        <ul class="footer__nav" role="list">
+          <li><a href="#" class="footer__link">Política de Privacidad</a></li>
+          <li><a href="#" class="footer__link">Términos y Condiciones</a></li>
+          <li><a href="#" class="footer__link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
