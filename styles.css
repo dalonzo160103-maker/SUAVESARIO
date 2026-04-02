@@ -612,7 +612,7 @@ fieldset {
 @media (min-width: 640px) {
   .pricing__grid {
     grid-template-columns: repeat(2, 1fr);
-    align-items: start;
+    align-items: stretch; /* ambas tarjetas ocupan la misma altura */
   }
 }
 
@@ -626,6 +626,7 @@ fieldset {
   display: flex;
   flex-direction: column;
   gap: var(--space-5);
+  height: 100%; /* ocupa toda la celda del grid */
   transition:
     border-color var(--transition-base),
     box-shadow   var(--transition-base),
@@ -711,6 +712,11 @@ fieldset {
   line-height: 1.5;
 }
 
+
+/* Botón CTA de la tarjeta empujado al fondo */
+.card .add-to-order-btn {
+  margin-top: auto;
+}
 
 /* ── Selector de Frecuencia (botones, NO <select>) ── */
 .freq-selector {}
